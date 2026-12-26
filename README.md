@@ -5,6 +5,8 @@ This project develops an Artificial Neural Network (ANN) model to predict the pe
 
 The model takes key adsorption parameters as input and provides real-time predictions through a Flask-based web application.
 
+Ayush Yadav, 25BDS0214
+
 ---
 
 ## Features
