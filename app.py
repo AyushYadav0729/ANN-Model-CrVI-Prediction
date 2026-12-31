@@ -7,9 +7,9 @@ app = Flask(__name__)
 
 # Load model and preprocessors once
 # Replace these filenames if your final cleaned-data model uses different names
-model = load_model("ann_removal_model_v3.keras")
-preprocessor = joblib.load("preprocessor_v3.pkl")
-y_scaler = joblib.load("y_scaler_v3.pkl")
+model = load_model("model/ann_removal_model_v3.keras")
+preprocessor = joblib.load("model/preprocessor_v3.pkl")
+y_scaler = joblib.load("model/y_scaler_v3.pkl")
 
 # Short names used by dataset/model
 ADSORBENT_OPTIONS = sorted([
